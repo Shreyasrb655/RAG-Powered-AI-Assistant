@@ -129,7 +129,7 @@ rag/
   app.py             puts the parts together for both apps
 data/                sample documents
 eval/                search quality check
-examples/            a recorded session with real answers
+examples/            script that records a session with real answers
 tests/               automated tests
 ```
 
