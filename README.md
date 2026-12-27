@@ -19,16 +19,18 @@ I built this as the capstone project for Ready Tensor's *Agentic AI Essentials* 
 ## How it works
 
 ```mermaid
-flowchart LR
-    subgraph Indexing
-        A[Documents] --> B[Chunks] --> C[Embeddings] --> D[(ChromaDB)]
-    end
-    subgraph Answering
-        Q[Question] --> R[Rewrite if it is a follow-up] --> S[Hybrid search]
-        D --> S
-        S -->|good matches| P[Prompt with passages] --> L[llama3.2] --> O[Answer and sources]
-        S -->|nothing relevant| N[Says it could not find it]
-    end
+flowchart TD
+    A[Your documents] --> B[Split into chunks]
+    B --> C[Turn chunks into embeddings]
+    C --> D[(ChromaDB)]
+
+    Q[Question] --> R[Rewrite it if it is a follow-up]
+    R --> S[Hybrid search: meaning + keywords]
+    D --> S
+    S -->|good matches| P[Prompt with the passages]
+    S -->|nothing relevant| N[Say it is not in the documents]
+    P --> L[llama3.2 in Ollama]
+    L --> O[Answer with sources]
 ```
 
 This is a workflow, not an agent: every question follows the same steps, which makes it cheaper, faster and easier to test.
