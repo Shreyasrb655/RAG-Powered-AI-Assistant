@@ -75,6 +75,22 @@ python cli.py -v                    # also show which passages were found
 
 To use your own documents, put them in `data`, or upload them in the browser. The nine sample files explain agents, prompting and RAG. Git ignores any other file in `data`, so your own documents won't be uploaded by accident.
 
+Real answers from `llama3.2` on my laptop:
+
+> **You:** How big should my chunks be?
+>
+> A chunk of 500 to 1000 characters with an overlap of 10 to 20 percent is a reasonable start. [1]
+>
+> **You:** And why do they overlap?
+>
+> The overlap repeats a little text between neighbouring chunks, so a sentence at the border isn't cut off from its meaning. [1]
+>
+> **You:** What is the capital of Australia?
+>
+> I couldn't find that in the documents.
+
+The full session, with sources, is in [examples/sample_session.md](examples/sample_session.md).
+
 ## Settings
 
 Everything is in `config.yaml`:
@@ -129,7 +145,7 @@ rag/
   app.py             puts the parts together for both apps
 data/                sample documents
 eval/                search quality check
-examples/            script that records a session with real answers
+examples/            recorded session with real answers, and the script that made it
 tests/               automated tests
 ```
 
