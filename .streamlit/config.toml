@@ -3,3 +3,8 @@ gatherUsageStats = false
 
 [client]
 toolbarMode = "minimal"
+
+# Only this computer can open the app. Without this, anyone on the same Wi-Fi
+# could read and upload documents.
+[server]
+address = "localhost"
