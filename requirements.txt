@@ -1,0 +1,14 @@
+# Tested together on Python 3.12 and 3.13.
+chromadb==1.5.9
+httpx==0.29.0
+langchain-core==1.9.7
+langchain-ollama==1.2.0
+langchain-text-splitters==1.2.0
+ollama==0.6.5
+pypdf==7.4.2
+pytest==9.2.0
+PyYAML==6.0.5
+streamlit==1.69.0
+
+# ChromaDB's built-in embedding model doesn't work with tokenizers 1.x yet.
+tokenizers==0.23.3

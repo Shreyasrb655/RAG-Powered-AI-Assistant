@@ -1,0 +1,58 @@
+# "answer_in" is the file that contains the answer.
+in_documents:
+  - {question: "When should I use an agent instead of a workflow?", answer_in: 01-agents-and-workflows.md}
+  - {question: "What do the letters in OODA stand for?", answer_in: 01-agents-and-workflows.md}
+  - {question: "How can several agents divide up one job?", answer_in: 01-agents-and-workflows.md}
+  - {question: "What are the building blocks of an AI agent?", answer_in: 02-parts-of-an-agent.md}
+  - {question: "Does the model run the tool itself?", answer_in: 02-parts-of-an-agent.md}
+  - {question: "What does orchestration mean?", answer_in: 02-parts-of-an-agent.md}
+  - {question: "Which parts can I use to build up a prompt?", answer_in: 03-prompt-design.md}
+  - {question: "How do I stop a document from hijacking my chatbot?", answer_in: 03-prompt-design.md}
+  - {question: "What temperature should I pick for factual answers?", answer_in: 03-prompt-design.md}
+  - {question: "Who introduced chain of thought prompting?", answer_in: 04-reasoning-techniques.md}
+  - {question: "Which technique mixes thinking with using tools?", answer_in: 04-reasoning-techniques.md}
+  - {question: "How do I handle a question that hides several smaller ones?", answer_in: 04-reasoning-techniques.md}
+  - {question: "How can I get JSON back from a model reliably?", answer_in: 05-structured-output-and-chaining.md}
+  - {question: "What does the pipe symbol do in LangChain?", answer_in: 05-structured-output-and-chaining.md}
+  - {question: "Why should the system prompt come before the user's text?", answer_in: 06-prompt-caching.md}
+  - {question: "How would I notice that my cached prompt expired?", answer_in: 06-prompt-caching.md}
+  - {question: "How do chatbots remember what I said earlier?", answer_in: 07-conversation-memory.md}
+  - {question: "Is it okay to save credit card numbers from a chat?", answer_in: 07-conversation-memory.md}
+  - {question: "Why do two sentences with different words get similar vectors?", answer_in: 08-embeddings-and-vector-databases.md}
+  - {question: "How many numbers are in a MiniLM vector?", answer_in: 08-embeddings-and-vector-databases.md}
+  - {question: "How is ChromaDB different from FAISS?", answer_in: 08-embeddings-and-vector-databases.md}
+  - {question: "How big should my text pieces be?", answer_in: 09-retrieval-augmented-generation.md}
+  - {question: "Should I retrain the model or look things up?", answer_in: 09-retrieval-augmented-generation.md}
+  - {question: "Why does an AI make things up?", answer_in: 09-retrieval-augmented-generation.md}
+  # The questions below were added after the settings were fixed, as a fair check.
+  - {question: "Is a workflow easier to test than an agent?", answer_in: 01-agents-and-workflows.md}
+  - {question: "What is the supervisor pattern?", answer_in: 01-agents-and-workflows.md}
+  - {question: "What is the difference between short-term and long-term memory?", answer_in: 02-parts-of-an-agent.md}
+  - {question: "What is few-shot prompting?", answer_in: 03-prompt-design.md}
+  - {question: "Why might ReAct never finish?", answer_in: 04-reasoning-techniques.md}
+  - {question: "Does a Pydantic schema guarantee correct values?", answer_in: 05-structured-output-and-chaining.md}
+  - {question: "Is the model's answer stored in the prompt cache?", answer_in: 06-prompt-caching.md}
+  - {question: "What does a sliding window forget?", answer_in: 07-conversation-memory.md}
+  - {question: "When is keyword search better than semantic search?", answer_in: 08-embeddings-and-vector-databases.md}
+  - {question: "Why do chunks overlap?", answer_in: 09-retrieval-augmented-generation.md}
+  - {question: "Is fine-tuning good for adding new facts?", answer_in: 09-retrieval-augmented-generation.md}
+  - {question: "Can I switch the embedding model without re-indexing?", answer_in: 08-embeddings-and-vector-databases.md}
+
+not_in_documents:
+  - "What is the capital of Australia?"
+  - "How do I cook biryani?"
+  - "Who won the last cricket world cup?"
+  - "What is the bus fare from Mandya to Mysore?"
+  - "How do I reset my email password?"
+  - "Which vitamins are in an orange?"
+  - "What is the boiling point of mercury?"
+  - "When did the Second World War end?"
+  - "How do I change a flat bicycle tyre?"
+  - "What is a good exercise for back pain?"
+  # Added after the settings were fixed.
+  - "What is the largest planet in the solar system?"
+  - "How do I apply for a passport?"
+  - "Which film won best picture last year?"
+  - "How do I train a dog to sit?"
+  - "What are the symptoms of dengue?"
+  - "How does a car engine work?"

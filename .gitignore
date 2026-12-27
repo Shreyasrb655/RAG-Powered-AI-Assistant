@@ -1,0 +1,17 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Created by the app
+chroma_db/
+
+# Your own documents stay on your computer. Only the sample files are shared.
+data/*
+!data/0[1-9]-*.md
+
+# Editors and secrets
+.vscode/
+.idea/
+.env

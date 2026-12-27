@@ -1,0 +1,21 @@
+# All settings live here. Change a value, save, and run again.
+
+documents:
+  folder: data            # put your .txt, .md and .pdf files here
+  chunk_size: 800         # characters per chunk
+  chunk_overlap: 120      # characters shared between neighbouring chunks
+
+retrieval:
+  index_folder: chroma_db # created automatically
+  top_k: 4                # how many chunks the LLM gets to read
+  min_score: 0.25         # weaker matches are ignored (0 to 1)
+  keyword_weight: 0.25    # 0 = meaning only, 1 = shared words only
+
+llm:
+  model: llama3.2         # any chat model from "ollama list"
+  temperature: 0
+  context_window: 4096
+  base_url: http://localhost:11434
+
+memory:
+  turns: 3                # past question-answer pairs to remember
